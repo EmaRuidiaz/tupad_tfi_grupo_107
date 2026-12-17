@@ -22,7 +22,7 @@ El presente proyecto consiste en una plataforma web integral **AgTech** orientad
 * **Backend API (Render):** https://tupad-tfi-grupo-107.onrender.com *(Health check: `/actuator/health` · Ping: `/api/ping`)*
 * **Base de Datos (Producción):** PostgreSQL gestionado en **Neon** *(configurado mediante variables de entorno fuera del repositorio)*.
 * **Informe Final (PDF):** [`docs/entrega-final/Informe_Final_Sistema_AgTech_Grupo107.pdf`](docs/entrega-final/Informe_Final_Sistema_AgTech_Grupo107.pdf) *(pendiente de incorporar el enlace al video final una vez grabado)*.
-* **Video de Presentación Final:** *Pendiente de incorporación del enlace.*
+* **Video de Presentación Final:** [Ver el vídeo en Google Drive](https://drive.google.com/file/d/1ii5Dq2hB63fo_1LeoPoVa0mtuFIFGzRM/view)
 
 > **Nota sobre el entorno gratuito en Render:** tras períodos de inactividad, la primera petición al backend puede demorar unos segundos hasta que el contenedor vuelva a estar activo (*cold start*).
 
